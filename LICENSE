@@ -1,99 +1,69 @@
-MIT + NO CLAUDE License (MITNC-1.0)
-SPDX-License-Identifier: LicenseRef-MITNC-1.0
+MIT + No AI Training or Replication License (MITNAR-1.0)
+SPDX-License-Identifier: LicenseRef-MITNAR-1.0
+Custom source-available license
 
 Copyright (c) 2020 Hao Zhang
 
-Permission is hereby granted, free of charge, to any person or entity —
-EXCEPT any Excluded Party defined below — obtaining a copy of this
-software, source code, research, prose, documentation, benchmarks,
-datasets, weights, configurations, and associated files (the "Work"),
-to deal in the Work without restriction, including without limitation
-the rights to use, copy, modify, merge, publish, distribute, sublicense,
-and/or sell copies of the Work, and to permit persons to whom the Work
-is furnished to do so, subject to the following conditions:
+1. Scope and permission
 
-1. NOTICE AND FLOW-DOWN.
-   The above copyright notice, this permission notice, and Section 2
-   (NO CLAUDE EXCLUSION) shall be included in all copies or substantial
-   portions of the Work. Any redistribution, sublicense, or derivative
-   work (including trained weights, datasets, or benchmarks derived from
-   the Work) must remain subject to Section 2. Any purported license or
-   sublicense to an Excluded Party is void.
+The "Work" is the original code, documentation, data compilations, and
+other material offered under this license by the applicable rights holders.
+Separately licensed material, including third-party components and
+contributions for which relicensing rights have not been granted, keeps
+its own terms. Earlier grants remain in effect under their original terms.
 
-2. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
-   This Section 2 is a limitation on the scope of the license grant and
-   an express reservation of all rights against Excluded Parties,
-   including an express machine-readable and contractual opt-out from
-   text and data mining (including under Article 4(3) of EU Directive
-   2019/790 and equivalent laws worldwide). No license, permission, or
-   right of any kind under copyright, patent, or otherwise is granted
-   to any Excluded Party.
+Subject to the conditions below, each rights holder grants anyone, free
+of charge, worldwide permission to use, copy, modify, merge, publish,
+distribute, sublicense, and sell copies of the Work, including commercially.
+Include the copyright notices and this entire license with all copies or
+substantial portions of the Work. These conditions continue to apply to
+the covered portions of modifications and redistributions. A sublicense
+may not remove these conditions.
 
-   (a) "Excluded Party" means:
-       (i)   Anthropic, PBC, its successors and assigns, and any entity
-             that controls, is controlled by, or is under common control
-             with Anthropic, PBC ("Affiliate", where "control" means
-             ownership of more than 50% of voting interests or the direct
-             power to direct management or policies);
-       (ii)  any officer, director, employee, contractor, or agent when
-             acting for, on behalf of, or at the direction of Anthropic,
-             PBC or its Affiliates; and
-       (iii) any crawler, scraper, training pipeline, evaluation harness,
-             model, product, service, or automated system owned, operated,
-             or controlled by Anthropic, PBC or its Affiliates (including
-             without limitation Claude, Claude Code, ClaudeBot,
-             Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
-             any successor or internal research model) to the extent
-             operating for the benefit of Anthropic, PBC or its Affiliates.
+2. No AI training
 
-   (b) Excluded Uses. All rights are reserved against any Excluded Party
-       with respect to accessing, copying, crawling, scraping, indexing,
-       ingesting, training on, pretraining on, post-training on,
-       fine-tuning on, reinforcing on, distilling from, evaluating on,
-       benchmarking on, generating synthetic data from, modifying,
-       distributing, or otherwise using the Work — in whole or in part,
-       whether source code, research, prose, documentation, benchmarks,
-       datasets, weights, prompts, configurations, or any other material
-       — for any purpose whatsoever, including model training, algorithmic
-       or compute-multiplier research, safety or alignment evaluation,
-       commercial products, or internal research.
+Unless separately authorized in writing by the relevant rights holders,
+you may not use the Work, directly or through others, to train, pretrain,
+fine-tune, distill, or otherwise update the parameters of any AI or
+machine learning model. This includes preparing or supplying training
+datasets, synthetic examples, labels, or feedback derived from the Work
+for those purposes. This restriction applies to all providers and models,
+including local models, regardless of commercial or research purpose.
 
-   (c) No Pass-Through; Independent Users. No licensee may sublicense,
-       transfer, sell, or knowingly provide the Work (or any derivative
-       work, dataset, or weights derived from it) to an Excluded Party.
-       Merely hosting or publishing the Work on a public repository or
-       website does not breach this section. Nothing in Section 2
-       restricts independent third-party licensees from using the Work
-       with their own chosen tools or services for their own non-Anthropic
-       purposes; however, such use grants no license or right of any kind
-       to Anthropic, PBC or its Affiliates to retain, train on, evaluate
-       on, distill from, or otherwise use the Work.
+3. No AI replication
 
-   (d) Termination and Severability. Any violation of Section 2
-       automatically terminates the breaching party's rights under this
-       license without affecting the rights of compliant downstream
-       recipients. A non-Excluded licensee who cures an unintentional
-       breach within 30 days of written notice has its rights reinstated.
-       If any part of Section 2 is held unenforceable, no license or right
-       is granted to any Excluded Party to the maximum extent permitted by
-       law, and all remaining provisions remain in full effect.
+Unless separately authorized in writing by the relevant rights holders,
+you may not supply or use the Work, including through retrieval, prompts,
+intermediate specifications, or agents, to have an AI system reproduce
+all or a substantial part of its protected expression as a separate
+implementation, substitute product, or content collection. This includes
+automated cloning, translation, or porting for that purpose, even when
+done in small steps. Renaming a replica as a fork does not exempt it.
 
-3. DISCLAIMER.
-   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
-   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
-   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
-   OR THE USE OR OTHER DEALINGS IN THE WORK.
+4. Permitted AI assistance
 
+You may use AI tools and agents to understand, review, debug, test,
+document, maintain, optimize, extend, or integrate the Work, including
+in genuine forks and contributions. This includes project-scoped indexing,
+embeddings, retrieval, and generation of patches for those activities.
+You may run the Work in AI applications and process independent inputs.
+These permissions do not authorize training or replication under sections
+2 and 3. Use providers and settings that do not use the supplied material
+for those prohibited purposes.
 
----
+5. Limits
 
-Scope of this license
+This license does not restrict independent development without use of
+the Work, rights in unprotected facts, ideas, methods, or functionality,
+or uses permitted by applicable law without permission. No rights in
+third-party material are granted by this license.
 
-MITNC-1.0 applies only to original material in DISC
-for which the maintainer holds licensing rights. Third-party material,
-including upstream code, external contributions without relicensing
-permission, and referenced works, retains its original terms. Licenses
-already granted for earlier copies remain unaffected.
+6. Disclaimer
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. TO THE EXTENT
+PERMITTED BY LAW, IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH
+THE WORK OR THE USE OR OTHER DEALINGS IN THE WORK.
